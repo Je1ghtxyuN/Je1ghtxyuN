@@ -38,16 +38,8 @@
 
 <div align="center">
 
-<img height="168" src="https://github-readme-stats.vercel.app/api?username=Je1ghtxyuN&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-<img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Je1ghtxyuN&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<br />
-
-<img src="https://streak-stats.demolab.com?user=Je1ghtxyuN&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Je1ghtxyuN&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+<img src="./assets/profile-card.svg" width="49%" alt="Profile card" />
+<img src="./assets/focus-card.svg" width="49%" alt="Focus card" />
 
 </div>
 
