@@ -1,0 +1,13 @@
+<svg width="520" height="220" viewBox="0 0 520 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Je1ghtxyuN focus card</title>
+  <desc id="desc">A static focus card showing current learning topics and tools.</desc>
+  <rect width="520" height="220" rx="18" fill="#111827"/>
+  <rect x="1" y="1" width="518" height="218" rx="17" stroke="#ec4899" stroke-opacity=".32" stroke-width="2"/>
+  <path d="M0 164 C96 112 154 207 260 154 C344 112 405 90 520 128 V220 H0 Z" fill="#2563eb" opacity=".15"/>
+  <path d="M0 190 C114 136 188 231 292 181 C378 140 439 130 520 152 V220 H0 Z" fill="#ec4899" opacity=".16"/>
+  <text x="32" y="50" fill="#e5e7eb" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Currently Learning</text>
+  <text x="32" y="86" fill="#cbd5e1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16">social agent / SAE</text>
+  <text x="32" y="128" fill="#e5e7eb" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Daily Tools</text>
+  <text x="32" y="164" fill="#cbd5e1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16">Python | Java | C++ | C# | JavaScript | Docker | Linux</text>
+  <text x="32" y="198" fill="#64748b" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">Static cards hosted in this repository for reliable loading.</text>
+</svg>
