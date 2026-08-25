@@ -2,7 +2,7 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,45:2563eb,100:ec4899&text=Je1ghtxyuN&fontAlign=50&fontAlignY=38&fontColor=ffffff&fontSize=54&desc=Code%20%7C%20Build%20%7C%20Explore&descAlign=50&descAlignY=58&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Je1ghtxyuN.;%5B%E8%AF%B7%E5%A1%AB%E5%86%99%E4%BD%A0%E7%9A%84%E4%B8%BB%E8%A6%81%E6%96%B9%E5%90%91%5D;%5B%E8%AF%B7%E5%A1%AB%E5%86%99%E4%BD%A0%E6%AD%A3%E5%9C%A8%E6%9E%84%E5%BB%BA%E7%9A%84%E4%B8%9C%E8%A5%BF%5D)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Je1ghtxyuN.)](https://git.io/typing-svg)
 
 ![profile views](https://komarev.com/ghpvc/?username=Je1ghtxyuN&style=for-the-badge&color=0ea5e9)
 ![followers](https://img.shields.io/github/followers/Je1ghtxyuN?style=for-the-badge&logo=github&color=111827)
