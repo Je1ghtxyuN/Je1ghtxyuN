@@ -34,12 +34,11 @@
 
 </div>
 
-## GitHub Dashboard
+## Visitors
 
 <div align="center">
 
-<img src="./assets/profile-card.svg" width="49%" alt="Profile card" />
-<img src="./assets/focus-card.svg" width="49%" alt="Focus card" />
+<img src="https://count.getloli.com/@Je1ghtxyuN?name=Je1ghtxyuN&theme=rule34&padding=7&offset=0&align=center&scale=1&pixelated=1&darkmode=auto" alt="Je1ghtxyuN visitor count" />
 
 </div>
 
