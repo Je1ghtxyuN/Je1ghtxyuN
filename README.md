@@ -16,7 +16,7 @@
 
 - **Name:** Je1ghtxyuN
 - **Focus:** Reinforcement Learning/AI agent/Full Stack
-- **Currently Learning:** social agent/SAE
+- **Currently Learning:** agent safety/SAE
 
 ## Tech Stack
 
